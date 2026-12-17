@@ -21,7 +21,7 @@ Git Deck runs a local PowerShell service and opens a browser-based interface. It
 
 ## Quick start
 
-There are two ways to get Git Deck. Either way, **the program to run is `git-dashboard.bat`** in the Git Deck folder. `GitDeck.exe` is not stored in Git; `git-dashboard.bat` builds it the first time.
+If you cloned the repository, run **`git-dashboard.bat`** to build and launch Git Deck. If you downloaded the release ZIP, extract it and run the included **`GitDeck.exe`**.
 
 ### A. From Git (clone, then pull for updates)
 
